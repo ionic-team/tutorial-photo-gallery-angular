@@ -7,6 +7,7 @@
   "description": "Renovate may only open or update PRs on Mondays, 6-10am ET.",
   "timezone": "America/New_York",
   "minimumReleaseAge": "3 days",
+  "minimumReleaseAgePackageManagerSync": true,
   "schedule": ["* 6-10 * * 1"],
   "semanticCommits": "enabled",
   "ignorePaths": ["android/**", "ios/**"],
