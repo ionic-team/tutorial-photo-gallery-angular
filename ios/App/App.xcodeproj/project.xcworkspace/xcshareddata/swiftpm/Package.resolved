@@ -1,15 +1,6 @@
 {
-  "originHash" : "0916f56918ade1f94eeaaf8750a297dc4af9598278579f90cf98c67d7175d608",
+  "originHash" : "acc92e06f10c5308882f7ece186a118f42cfb5881ead2cb537d416df78439415",
   "pins" : [
-    {
-      "identity" : "capacitor-swift-pm",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/ionic-team/capacitor-swift-pm.git",
-      "state" : {
-        "revision" : "155288ea5042798b040034c87da041cdf09fc2ee",
-        "version" : "8.7.1"
-      }
-    },
     {
       "identity" : "ion-ios-camera",
       "kind" : "remoteSourceControl",
