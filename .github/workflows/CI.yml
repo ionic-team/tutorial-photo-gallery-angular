@@ -102,7 +102,8 @@ jobs:
     name: Build iOS
     needs: changes
     # A job skipped by `if` reports success, so it can be a required check.
-    if: needs.changes.outputs.native == 'true'
+    # It also runs if `changes` fails, so a failed check can't skip the build.
+    if: ${{ !cancelled() && needs.changes.outputs.native != 'false' }}
     runs-on: macOS-latest
 
     steps:
@@ -131,7 +132,8 @@ jobs:
     name: Build Android
     needs: changes
     # A job skipped by `if` reports success, so it can be a required check.
-    if: needs.changes.outputs.native == 'true'
+    # It also runs if `changes` fails, so a failed check can't skip the build.
+    if: ${{ !cancelled() && needs.changes.outputs.native != 'false' }}
     runs-on: ubuntu-latest
 
     steps:
