@@ -14,7 +14,7 @@
     "lint": "npm run eslint && npm run typecheck:e2e && npm run prettier -- --check",
     "lint:fix": "npm run eslint -- --fix && npm run prettier -- --write",
     "eslint": "ng lint --max-warnings 0",
-    "prettier": "prettier \"**/*.{ts,html}\"",
+    "prettier": "prettier \"**/*.{ts,html}\" \"*.{js,mjs,cjs,mts}\"",
     "typecheck:e2e": "tsc -p tsconfig.e2e.json",
     "test": "npm run test:unit && npm run test:e2e",
     "test:unit": "ng test --no-watch",
